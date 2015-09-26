@@ -1,0 +1,1 @@
+This content is in the [public domain](http://unlicense.org/) and is not eligible for copyright protection.
